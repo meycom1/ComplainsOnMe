@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>תלונות בע"מ</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@100..900&family=Noto+Sans+Hebrew:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="header">
+    <h1>מרכז התלונות</h1>
+    <h2>המקום הטוב ביותר להתלונן בו על נריה</h2>
+  </div>
+
+  <div class="container">
+    <div class="manu"><a href="fish.html">עוד מידע</a></div>
+    <div class="manu"><a href="story.html">הסיפור שלנו</a></div>
+    <div class="manu"><a href="index.html">מסך הבית</a></div>
+  </div>
+
+
+  <form
+    action="https://formspree.io/f/xgvnlkrn"
+    method="POST"
+    enctype="multipart/form-data"
+    class="problem"
+  >
+    <p class="specpro">שמך המלא:</p>
+    <input type="text" name="name" id = "namebox" placeholder="הכנס את שמך כאן" required>
+
+    <p class="specpro">מה הבעיה?</p>
+    <select name="choose" id="choise">
+      <option value="חפץ שלא חזר למקומו">חפץ שלא חזר למקומו</option>
+      <option value="אי החזרה של חפץ">אי החזרה של חפץ</option>
+      <option value="לכלוך שהושאר">לכלוך שהושאר</option>
+      <option value="חוסר ניקיון חפץ\משטח">חוסר ניקיון חפץ\משטח</option>
+      <option value="חפץ שהושאר">חפץ שהושאר</option>
+      <option value="חפץ חשוד">חפץ חשוד</option>
+      <option value="חוסר זמינות עקב עומס">חוסר זמינות עקב עומס</option>
+      <option value="חוסר זמינות עקב רעש">חוסר זמינות עקב רעש</option>
+      <option value="התעוררתי על צד שמאל">התעוררתי על צד שמאל</option>  
+      <option value="התעוררתי על צד ימין">התעוררתי על צד ימין</option>
+      <option value="התעוררתי על הגב">התעוררתי על הגב</option>
+      <option value="התעוררתי על הבטן">התעוררתי על הבטן</option>
+      <option value="נזכרתי בכך וזה הפריע">נזכרתי בכך וזה הפריע</option>
+      <option value="מתקיים">מתקיים</option>
+      <option value="נושם חזק מידי">נושם חזק מידי</option>
+      <option value="עומד במקום לא מתאים">עומד במקום לא מתאים</option>
+      <option value="יושב במקום לא מתאים">יושב במקום לא מתאים</option>
+      <option value="שוכב במקום לא מתאים">שוכב במקום לא מתאים</option>
+      <option value="מדבר במקום לא מתאים">מדבר במקום לא מתאים</option>
+      <option value="נושם חזק מידי">נושם חזק מידי</option>
+      <option value="נמצא במקלחת הרבה זמן">נמצא במקלחת הרבה זמן</option>
+      <option value="חוסר במזון חם">חוסר במזון חם</option>
+      <option value="סתם בא לי לעצבן">סתם בא לי לעצבן</option>
+      <option value="פח אשפה מלא">פח אשפה מלא</option>
+      <option value="פח אשפה מסריח">פח אשפה מסריח</option>
+      <option value="פח אשפה מלא ומסריח">פח אשפה מלא ומסריח</option>
+      <option value="גנבתי לך את הגינסים">גנבתי לך את הגינסים</option>
+      <option value="מסתכל מוזר">מסתכל מוזר</option>
+      <option value="שאם לרעה בחפץ\משטח מסויים">שימוש לרעה בחפץ\משטח מסויים</option>
+      <option value="חתיך מידי">חתיך מידי</option>
+      <option value="שכחה או אבדה של דבר">שכחה או אבדה של דבר</option>
+      <option value="שכחתי על מה רציתי להתלונן">שכחתי על מה רציתי להתלונן</option>
+
+      <option value="אחר">אחר</option>
+  
+    </select>
+
+    <p class="specpro">פרט על הבעיה</p>
+    <textarea name="problem" id = "text" placeholder="תחפור כאן בבקשה (אופציונלי)"></textarea>
+
+    <p class="specpro" style="top: -35px">מיקום הבעיה</p>
+    <textarea name="problem" style="top: -40px" id = "place" placeholder="הכנס מיקום כאן"></textarea>
+
+    <p class="specpro" style="top: -40px">עד כמה הבעיה חמורה? (1-10)</p>
+    <input id="level" type="number" name="severity" min="1" max="10" required>
+
+    <button type="submit" id = "submit">שלח תלונה</button>
+  </form>
+ <hr>
+             <p> כל הזכויות שמורות לתלונות נריה בע"מ 2007-2026 </p>
+
+
+</body>
+</html>
